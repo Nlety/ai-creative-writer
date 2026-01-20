@@ -1,0 +1,97 @@
+/* AI Creative Writer Styles */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+#output-area,
+.prose {
+    font-family: 'Noto Serif SC', 'Georgia', serif;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #fcd34d;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #fbbf24;
+}
+
+.type-btn.active {
+    background: linear-gradient(135deg, #f59e0b, #f43f5e);
+    color: white;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.work-item {
+    padding: 12px;
+    background: #fffbeb;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+}
+
+.work-item:hover {
+    background: #fef3c7;
+    border-color: #fcd34d;
+}
+
+.work-item .title {
+    font-weight: 500;
+    color: #78350f;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.work-item .meta {
+    font-size: 11px;
+    color: #a3a3a3;
+    display: flex;
+    gap: 8px;
+}
+
+.work-item .type-badge {
+    padding: 2px 8px;
+    background: #fef3c7;
+    color: #d97706;
+    border-radius: 9999px;
+    font-size: 10px;
+}
+
+#library-panel.open {
+    transform: translateX(0);
+}
+
+#library-overlay.show {
+    display: block;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#settings-modal.show {
+    display: flex !important;
+}
+
+#loading-overlay.show {
+    display: flex !important;
+}
+
+#toast.show {
+    display: block !important;
+}
+
+::selection {
+    background: rgba(251, 191, 36, 0.3);
+}

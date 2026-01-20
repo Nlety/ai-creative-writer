@@ -1,0 +1,7 @@
+{
+    "name": "ai-creative-writer",
+    "entry": "./edge-functions/writer-storage.js",
+    "assets": {
+        "directory": "./"
+    }
+}
